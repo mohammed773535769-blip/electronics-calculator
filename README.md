@@ -1,9 +1,9 @@
 # Electronics Calculator
 
-[![Version](https://img.shields.io/github/v/release/yourusername/echancer.svg)](https://github.com/yourusername/ElectronicsCalculator/releases/latest)
-[![License](https://img.shields.io/github/license/USERNAME/electronics-calculator?style=flat-square)](https://github.com/USERNAME/electronics-calculator/blob/main/LICENSE)
-[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
-[![Platform](https://img.shields.io/badge/platform-windows%20%7C%20linux-blue)](https://www.microsoft.com/windows/)
+[![Release](https://img.shields.io/github/v/release/mohammed773535769-blip/electronics-calculator?style=flat-square)](https://github.com/mohammed773535769-blip/electronics-calculator/releases)
+[![License](https://img.shields.io/github/license/mohammed773535769-blip/electronics-calculator?style=flat-square)](https://github.com/mohammed773535769-blip/electronics-calculator/blob/main/LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue?style=flat-square&logo=python)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue?style=flat-square)
 
 **A modern offline engineering toolkit for electronics, electrical engineering, mechatronics, and embedded systems.**
 
